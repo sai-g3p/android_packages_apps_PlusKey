@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pluskey_title">Plus Key</string>
+    <string name="pluskey_summary">Choose what the Plus Key does</string>
+    <string name="pluskey_action_title">Action</string>
+    <string name="pluskey_app_title">App</string>
+
+    <string-array name="pluskey_action_entries">
+        <item>Default</item>
+        <item>Cycle ringer mode</item>
+        <item>Take screenshot</item>
+        <item>Open app</item>
+    </string-array>
+    <string-array name="pluskey_action_values" translatable="false">
+        <item>default</item>
+        <item>ringer</item>
+        <item>screenshot</item>
+        <item>app</item>
+    </string-array>
+</resources>

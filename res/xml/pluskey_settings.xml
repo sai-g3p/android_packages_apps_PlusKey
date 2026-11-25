@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/pluskey_title">
+
+    <ListPreference
+        android:key="pluskey_action"
+        android:title="@string/pluskey_action_title"
+        android:entries="@array/pluskey_action_entries"
+        android:entryValues="@array/pluskey_action_values"
+        android:defaultValue="default"
+        app:useSimpleSummaryProvider="true" />
+
+    <ListPreference
+        android:key="pluskey_app"
+        android:title="@string/pluskey_app_title"
+        app:useSimpleSummaryProvider="true" />
+
+</PreferenceScreen>

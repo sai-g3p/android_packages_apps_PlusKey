@@ -1,0 +1,23 @@
+// SPDX-License-Identifier: Apache-2.0
+
+android_app {
+    name: "PlusKey",
+    defaults: ["SettingsLibDefaults"],
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    certificate: "platform",
+    platform_apis: true,
+    system_ext_specific: true,
+    privileged: true,
+    static_libs: [
+        "androidx.preference_preference",
+        "SettingsLib",
+    ],
+    // KeyHandler is loaded from the APK by PhoneWindowManager via PathClassLoader.
+    dex_preopt: {
+        enabled: false,
+    },
+    optimize: {
+        enabled: false,
+    },
+}
